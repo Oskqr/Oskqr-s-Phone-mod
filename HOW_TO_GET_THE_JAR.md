@@ -22,3 +22,6 @@ Pick whichever of these is easier. Neither needs any programming.
 ## Then, either way
 Put the jar in your Minecraft `mods` folder together with **Fabric API for 26.2** (get it on Modrinth or CurseForge) and
 start the game with the Fabric loader.
+
+## Using it
+Start a world or join any server and press **P**. There is no item to find.

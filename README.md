@@ -13,8 +13,10 @@ icons, model or wallpapers were copied. The artwork is my own.
 - `docs/` audit of the original, and API notes for 26.2
 
 ## Using the phone
-- Craft: iron ingot, glass pane, redstone (`IGI` / `IRI`), or find it in the creative Tools tab.
-- Open: **P** with a phone in your inventory, or right-click with it. **H** hangs up (rebindable).
+- There is no item to craft or carry. The phone is always with you: press **P** any time you are in a world, on any server or in singleplayer.
+  **H** hangs up a call. Both keys can be changed in Controls under "Handset".
+- The mod is client-side only. It never talks to the game server, so it works on servers that do not have it installed.
+  (Some servers have their own rules about client mods, so check those if a server is strict.)
 - Apps: Phone, Messages, Video, Camera, Contacts, Photos, Clock (clock, stopwatch, timer, alarm), Compass (waypoints), Settings.
 - Camera, Photos, Clock, Compass and Settings work on their own. Messages, Phone, Video and Contacts need a relay.
 
@@ -48,7 +50,7 @@ No automatic connection, no hidden second server, no DNS-over-HTTPS tricks, no s
 keys can be passphrase-protected, friends' keys are pinned and changes are blocked until you accept them.
 
 ## Not built (honest list)
-- The in-world phone whose screen shows the live UI: you get a 3D phone model in your hand plus a full-screen phone UI.
+- A phone you can see in your hand: that needs an item, which would not work on servers without the mod, so the phone is a full-screen UI opened with P.
 - Share (nearby players) and Store apps. Emoji. Case colours. Photo wallpapers (there are 6 gradient wallpapers).
 - Adding people to a group call after it started. Contact avatars. Voice notes, read receipts, typing indicators.
 

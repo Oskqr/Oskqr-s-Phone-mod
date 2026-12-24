@@ -1,7 +1,6 @@
 package dev.handset.client;
 
 import com.mojang.blaze3d.platform.InputConstants;
-import dev.handset.Handset;
 import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientLifecycleEvents;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
@@ -9,8 +8,6 @@ import net.fabricmc.fabric.api.client.keymapping.v1.KeyMappingHelper;
 import net.minecraft.client.KeyMapping;
 import net.minecraft.client.Minecraft;
 import net.minecraft.resources.Identifier;
-import net.minecraft.world.entity.player.Player;
-import net.minecraft.world.item.ItemStack;
 import org.lwjgl.glfw.GLFW;
 
 public class HandsetClient implements ClientModInitializer {
@@ -24,15 +21,13 @@ public class HandsetClient implements ClientModInitializer {
 		openKey = KeyMappingHelper.registerKeyMapping(new KeyMapping("key.handset.open", InputConstants.Type.KEYSYM, GLFW.GLFW_KEY_P, category));
 		hangupKey = KeyMappingHelper.registerKeyMapping(new KeyMapping("key.handset.hangup", InputConstants.Type.KEYSYM, GLFW.GLFW_KEY_H, category));
 
-		Handset.openPhone = HandsetClient::openPhone;
-
 		ClientTickEvents.END_CLIENT_TICK.register(HandsetClient::tick);
 		ClientLifecycleEvents.CLIENT_STOPPING.register(client -> OnlineManager.get().shutdown());
 	}
 
 	private static void tick(Minecraft mc) {
 		while (openKey.consumeClick()) {
-			if (mc.player != null && mc.gui.screen() == null && hasPhone(mc.player)) openPhone();
+			if (mc.player != null && mc.gui.screen() == null) openPhone();
 		}
 		while (hangupKey.consumeClick()) {
 			if (mc.player != null) OnlineManager.get().hangUp();
@@ -54,13 +49,5 @@ public class HandsetClient implements ClientModInitializer {
 	private static void openPhone() {
 		Minecraft mc = Minecraft.getInstance();
 		if (mc.player != null) mc.gui.setScreen(new PhoneScreen());
-	}
-
-	private static boolean hasPhone(Player player) {
-		for (int i = 0; i < player.getInventory().getContainerSize(); i++) {
-			ItemStack stack = player.getInventory().getItem(i);
-			if (stack.is(Handset.PHONE)) return true;
-		}
-		return false;
 	}
 }

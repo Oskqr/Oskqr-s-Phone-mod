@@ -3,17 +3,14 @@
 	"id": "handset",
 	"version": "${version}",
 	"name": "Handset",
-	"description": "A craftable smartphone: end-to-end encrypted messages, voice and video calls, camera, photos, GPS and more.",
+	"description": "A phone you can open any time, on any server: end-to-end encrypted messages, voice and video calls, group calls, camera, photos, compass and more. Client-side only.",
 	"authors": [
 		"You"
 	],
 	"license": "CC0-1.0",
 	"icon": "assets/handset/icon.png",
-	"environment": "*",
+	"environment": "client",
 	"entrypoints": {
-		"main": [
-			"dev.handset.Handset"
-		],
 		"client": [
 			"dev.handset.client.HandsetClient"
 		]
