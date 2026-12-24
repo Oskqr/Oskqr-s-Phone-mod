@@ -1,0 +1,9 @@
+{
+  "name": "handset-relay",
+  "version": "1.0.0",
+  "description": "Relay for the Handset phone mod: friends, end-to-end encrypted messages, call routing.",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "license": "CC0-1.0",
+  "dependencies": { "ws": "^8.18.0" }
+}
