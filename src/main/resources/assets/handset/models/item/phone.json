@@ -1,0 +1,43 @@
+{
+	"credit": "Original model for the Handset mod",
+	"texture_size": [64, 64],
+	"textures": {
+		"all": "handset:item/phone",
+		"particle": "handset:item/phone"
+	},
+	"elements": [
+		{
+			"name": "body",
+			"from": [5, 2, 7.5],
+			"to": [11, 14, 8.5],
+			"faces": {
+				"south": {"uv": [0, 0, 6, 12], "texture": "#all"},
+				"north": {"uv": [6, 0, 12, 12], "texture": "#all"},
+				"east":  {"uv": [12, 0, 13, 12], "texture": "#all"},
+				"west":  {"uv": [13, 0, 14, 12], "texture": "#all"},
+				"up":    {"uv": [0, 12, 6, 13], "texture": "#all"},
+				"down":  {"uv": [6, 12, 12, 13], "texture": "#all"}
+			}
+		},
+		{
+			"name": "camera_bump",
+			"from": [6, 10.6, 7.1],
+			"to": [8.6, 13.2, 7.5],
+			"faces": {
+				"north": {"uv": [14, 0, 16, 2], "texture": "#all"},
+				"east":  {"uv": [14, 2, 14.5, 4], "texture": "#all"},
+				"west":  {"uv": [14, 2, 14.5, 4], "texture": "#all"},
+				"up":    {"uv": [14, 2, 16, 2.5], "texture": "#all"},
+				"down":  {"uv": [14, 2, 16, 2.5], "texture": "#all"}
+			}
+		}
+	],
+	"display": {
+		"gui":                 {"rotation": [0, 0, 0],    "translation": [0, 0, 0],      "scale": [1.15, 1.15, 1.15]},
+		"ground":              {"rotation": [90, 0, 0],   "translation": [0, 2, 0],      "scale": [0.8, 0.8, 0.8]},
+		"fixed":               {"rotation": [0, 180, 0],  "translation": [0, 0, 0],      "scale": [1.0, 1.0, 1.0]},
+		"thirdperson_righthand": {"rotation": [0, 0, 0],  "translation": [0, 3, 1],      "scale": [0.8, 0.8, 0.8]},
+		"firstperson_righthand": {"rotation": [-6, 0, 0], "translation": [2.5, 1.5, -2], "scale": [1.1, 1.1, 1.1]},
+		"firstperson_lefthand":  {"rotation": [-6, 0, 0], "translation": [-2.5, 1.5, -2], "scale": [1.1, 1.1, 1.1]}
+	}
+}

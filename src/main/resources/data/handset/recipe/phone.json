@@ -1,0 +1,17 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern": [
+		"IGI",
+		"IRI"
+	],
+	"key": {
+		"I": "minecraft:iron_ingot",
+		"G": "minecraft:glass_pane",
+		"R": "minecraft:redstone"
+	},
+	"result": {
+		"id": "handset:phone",
+		"count": 1
+	}
+}
